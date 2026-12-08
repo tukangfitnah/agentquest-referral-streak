@@ -16,6 +16,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Review note (parent, 8 Des 2026): the streak-day reward is the retention hook — the referrer must keep checking in daily to protect the extra days, so one mint becomes a habit loop, not a one-off referral.
 const SENTENCE =
   "Give every badge holder a referral link: each friend who mints a badge through it adds one day to the referrer's check-in streak, and five mints unlock a 'Recruiter' badge.";
 
